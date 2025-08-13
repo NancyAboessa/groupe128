@@ -54,8 +54,10 @@ class MyHomePage extends StatelessWidget {
             BlocBuilder<CounterCubit, CounterState>(
               builder: (context, state) {
                 return Text(
+
                   "${cubit.counter}",
                   style: Theme.of(context).textTheme.headlineMedium,
+
                 );
 
               },
