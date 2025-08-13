@@ -57,6 +57,7 @@ class MyHomePage extends StatelessWidget {
                   "${cubit.counter}",
                   style: Theme.of(context).textTheme.headlineMedium,
                 );
+
               },
             ),
           ],
