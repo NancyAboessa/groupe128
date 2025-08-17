@@ -56,6 +56,7 @@ class MyHomePage extends StatelessWidget {
               builder: (context, state) {
                 return Text(
 
+
                   "${cubit.counter}",
                   style: Theme.of(context).textTheme.headlineMedium,
 
